@@ -1,0 +1,57 @@
+h1 {
+    color: blue;
+}
+
+.operator {
+    background-color: blue;
+    color: white;
+    flex: 0.3;
+}
+
+#clear {
+    background-color: red;
+    color: white;
+}
+
+body {
+    background-color: lightgray;
+    font-family: arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+}
+
+.calculator {
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 75%;
+    padding: 5px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.operations {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}

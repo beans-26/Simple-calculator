@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+    
+<body>
+    <div class="calculator">
+    <h1>My Calculator</h1>
+    <p>this is a simple calculator</p>
+<hr>
+<label for="num1">First number: </label>
+<input type="number" id="num1" placeholder="Enter first number">
+
+<label for="num2">Second number: </label>
+<input type="number" id="num2" placeholder="Enter second number">
+
+    <div class="operations">
+    <button class="operator" onclick="add()">+</button>
+    <button class="operator" onclick="sub()">-</button>
+    <button class="operator" onclick="multi()">*</button>
+    <button class="operator" onclick="divi()">/</button>
+    </div>
+
+    <p id="result">Result: </p>
+<hr>
+     <button id="clear" onclick="clearCalculator()">clear</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
